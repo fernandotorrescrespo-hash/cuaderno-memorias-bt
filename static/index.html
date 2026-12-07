@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuaderno Memorias EDAR / EBAR / Industria</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Asistente técnico</p>
+      <h1>Cuaderno Memorias EDAR / EBAR / Industria</h1>
+    </div>
+    <div class="status-pill">
+      <span id="doneCount">0</span>/<span id="totalCount">0</span> campos completados
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="project-stamp">
+        <span>Proyecto</span>
+        <strong id="projectName">Sin título</strong>
+      </div>
+      <nav id="blocksNav" class="blocks"></nav>
+      <div class="side-actions">
+        <button id="reviewBtn" class="ghost" type="button">Revisar datos</button>
+        <button id="resetBtn" class="ghost warning" type="button">Reabrir cuaderno</button>
+      </div>
+    </aside>
+
+    <section class="card question-card">
+      <div class="question-meta">
+        <span id="blockName">Bloque</span>
+        <code id="questionCode">campo</code>
+      </div>
+      <h2 id="questionText">Cargando pregunta...</h2>
+      <p id="questionHelp" class="help"></p>
+
+      <div id="answerArea" class="answer-area"></div>
+
+      <div class="nav-actions">
+        <button id="prevBtn" class="secondary" type="button">Anterior</button>
+        <button id="pendingBtn" class="pending" type="button">Marcar pendiente</button>
+        <button id="nextBtn" type="button">Siguiente</button>
+      </div>
+    </section>
+
+    <section class="card final-card hidden" id="finalCard">
+      <p class="eyebrow">Sello de proyecto</p>
+      <h2>Datos listos para generar</h2>
+      <p class="help">Puedes revisar el resumen, volver a cualquier pregunta o generar el Word sobre la plantilla original.</p>
+      <div id="summary" class="summary"></div>
+      <div class="stamp-actions">
+        <button id="generateBtn" type="button">GENERAR WORD</button>
+        <button id="backToQuestionsBtn" class="secondary" type="button">REVISAR DATOS</button>
+        <button id="openNotebookBtn" class="ghost" type="button">REABRIR CUADERNO</button>
+      </div>
+      <div id="generateResult" class="result"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
