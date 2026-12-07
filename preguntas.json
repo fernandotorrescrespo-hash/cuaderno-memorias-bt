@@ -1,0 +1,932 @@
+{
+  "titulo": "Cuaderno de datos EDAR / EBAR / Industria",
+  "version": "0.1",
+  "plantilla": "memoria_ejemplo.docx",
+  "preguntas": [
+    {
+      "id": "titulo_proyecto",
+      "bloque": "Proyecto y titular",
+      "pregunta": "Título del proyecto",
+      "ayuda": "Ejemplo: PROYECTO DE INSTALACIÓN ELÉCTRICA DE BT PARA LA EBAR...",
+      "tipo": "texto_largo",
+      "placeholder": [
+        "TÍTULO DEL PROYECTO"
+      ]
+    },
+    {
+      "id": "expediente",
+      "bloque": "Proyecto y titular",
+      "pregunta": "Número de expediente",
+      "tipo": "texto",
+      "placeholder": [
+        "Nº EXPEDIENTE"
+      ]
+    },
+    {
+      "id": "titular",
+      "bloque": "Proyecto y titular",
+      "pregunta": "Titular",
+      "tipo": "texto",
+      "placeholder": [
+        "TITULAR",
+        "Titular"
+      ]
+    },
+    {
+      "id": "cif_titular",
+      "bloque": "Proyecto y titular",
+      "pregunta": "CIF del titular",
+      "tipo": "texto",
+      "placeholder": [
+        "CIF TITULAR"
+      ]
+    },
+    {
+      "id": "domicilio_titular",
+      "bloque": "Proyecto y titular",
+      "pregunta": "Domicilio del titular",
+      "tipo": "texto",
+      "placeholder": [
+        "DOMICILIO TITULAR",
+        "Domicilio titular"
+      ]
+    },
+    {
+      "id": "poblacion_titular",
+      "bloque": "Proyecto y titular",
+      "pregunta": "Población del titular",
+      "tipo": "texto",
+      "placeholder": [
+        "POBLACIÓN TITULAR",
+        "Población titular"
+      ]
+    },
+    {
+      "id": "provincia_titular",
+      "bloque": "Proyecto y titular",
+      "pregunta": "Provincia del titular",
+      "tipo": "texto",
+      "placeholder": [
+        "PROVINCIA TITULAR",
+        "Provincia titular"
+      ]
+    },
+    {
+      "id": "cp_titular",
+      "bloque": "Proyecto y titular",
+      "pregunta": "Código postal del titular",
+      "tipo": "texto",
+      "placeholder": [
+        "CP TITULAR"
+      ]
+    },
+    {
+      "id": "direccion_obra",
+      "bloque": "Emplazamiento",
+      "pregunta": "Dirección de la obra",
+      "tipo": "texto",
+      "placeholder": [
+        "DIRECCION OBRA",
+        "DIRECCIÓN OBRA"
+      ]
+    },
+    {
+      "id": "municipio_obra",
+      "bloque": "Emplazamiento",
+      "pregunta": "Municipio de la obra",
+      "tipo": "texto",
+      "placeholder": [
+        "MUNICIPIO OBRA",
+        "Municipio obra",
+        "MUNICIPIO",
+        "Municipio"
+      ]
+    },
+    {
+      "id": "provincia_obra",
+      "bloque": "Emplazamiento",
+      "pregunta": "Provincia de la obra",
+      "tipo": "texto",
+      "placeholder": [
+        "PROVINCIA OBRA",
+        "PROVINCIA OBRA ",
+        "Provincia obra",
+        "Provincia"
+      ]
+    },
+    {
+      "id": "cp_obra",
+      "bloque": "Emplazamiento",
+      "pregunta": "Código postal de la obra",
+      "tipo": "texto",
+      "placeholder": [
+        "CP OBRA",
+        "CP Obra"
+      ]
+    },
+    {
+      "id": "tipo_instalacion",
+      "bloque": "Tipo y descripción",
+      "pregunta": "Tipo de instalación",
+      "tipo": "opciones",
+      "opciones": [
+        "EDAR",
+        "EBAR",
+        "INDUSTRIA",
+        "OTRA"
+      ],
+      "placeholder": [
+        "PENDIENTE DE DEFINIR EDAR-EBAR-INDUSTRIA"
+      ],
+      "ayuda": "Elige OTRA si la memoria corresponde a una instalación distinta; el cuaderno te pedirá la descripción técnica."
+    },
+    {
+      "id": "tipo_instalacion_otro",
+      "bloque": "Tipo y descripción",
+      "pregunta": "Tipo de instalación, si has elegido OTRA",
+      "ayuda": "Ejemplo: bombeo pluvial, estación de tratamiento, nave logística, taller, climatización, instalación agroindustrial...",
+      "mostrar_si": {
+        "id": "tipo_instalacion",
+        "valor": "OTRA"
+      },
+      "tipo": "texto",
+      "placeholder": []
+    },
+    {
+      "id": "uso_tecnico_otro",
+      "bloque": "Tipo y descripción",
+      "pregunta": "Uso principal técnico de la instalación",
+      "ayuda": "Descríbelo en bruto; la app lo convertirá en texto técnico para la memoria.",
+      "mostrar_si": {
+        "id": "tipo_instalacion",
+        "valor": "OTRA"
+      },
+      "tipo": "texto_largo",
+      "placeholder": [
+        "uso principal"
+      ]
+    },
+    {
+      "id": "nombre_corto",
+      "bloque": "Tipo y descripción",
+      "pregunta": "Nombre corto de la planta",
+      "ayuda": "Se usará donde la plantilla pide una denominación breve.",
+      "tipo": "texto",
+      "placeholder": [
+        "PENDIENTE DE DEFINIR"
+      ]
+    },
+    {
+      "id": "objeto_proyecto",
+      "bloque": "Tipo y descripción",
+      "pregunta": "Objeto del proyecto, en borrador",
+      "ayuda": "Escríbelo en bruto; la app lo redactará con tono técnico.",
+      "tipo": "texto_largo",
+      "placeholder": [
+        "OBJETO DEL PROYECTO"
+      ]
+    },
+    {
+      "id": "antecedentes",
+      "bloque": "Tipo y descripción",
+      "pregunta": "Antecedentes o motivación",
+      "ayuda": "Puedes escribir 'hazlos tú' y se redactarán automáticamente con estilo técnico de memoria.",
+      "tipo": "texto_largo",
+      "placeholder": [
+        "PENDIENTE DE DEFINICIÓN ANTECEDENTES / MOTIVACION"
+      ]
+    },
+    {
+      "id": "compania",
+      "bloque": "Suministro eléctrico",
+      "pregunta": "Compañía suministradora",
+      "tipo": "texto",
+      "placeholder": [
+        "COMPAÑÍA SUMINISTRADORA"
+      ]
+    },
+    {
+      "id": "tipo_suministro",
+      "bloque": "Suministro eléctrico",
+      "pregunta": "Tipo de suministro",
+      "tipo": "opciones",
+      "opciones": [
+        "BT",
+        "MT"
+      ],
+      "placeholder": [
+        "Tipo de Suministro MT/BT",
+        "MT/BT"
+      ]
+    },
+    {
+      "id": "numero_transformadores",
+      "bloque": "Centro de transformación",
+      "pregunta": "Número de transformadores del CT",
+      "ayuda": "Solo aparece para suministro en MT. Ejemplo: 1.",
+      "mostrar_si": {
+        "id": "tipo_suministro",
+        "valor": "MT"
+      },
+      "tipo": "numero",
+      "placeholder": [
+        "numero de transformadores",
+        "Número de transformadores del CT"
+      ]
+    },
+    {
+      "id": "potencia_transformadores",
+      "bloque": "Centro de transformación",
+      "pregunta": "Potencia de cada transformador",
+      "ayuda": "Ejemplo: 250 kVA. Si todos son iguales, indica una sola potencia.",
+      "mostrar_si": {
+        "id": "tipo_suministro",
+        "valor": "MT"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "potencia de transformadores",
+        "POTENCIA TRANSFORMADOR CT"
+      ]
+    },
+    {
+      "id": "potencia_total_ct",
+      "bloque": "Centro de transformación",
+      "pregunta": "Potencia total del CT",
+      "ayuda": "Puedes dejarlo pendiente si coincide con número x potencia de transformador; la app intentará calcularlo.",
+      "mostrar_si": {
+        "id": "tipo_suministro",
+        "valor": "MT"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "POTENCIA TOTAL CT"
+      ]
+    },
+    {
+      "id": "relacion_transformacion",
+      "bloque": "Centro de transformación",
+      "pregunta": "Relación de transformación",
+      "ayuda": "Ejemplo: 25 kV / 400 V.",
+      "mostrar_si": {
+        "id": "tipo_suministro",
+        "valor": "MT"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "RELACIÓN DE TRANSFORMACIÓN"
+      ]
+    },
+    {
+      "id": "origen_instalacion",
+      "bloque": "Suministro eléctrico",
+      "pregunta": "Origen de la instalación",
+      "ayuda": "Ejemplo: red de BT de la compañía a través de armario de medida a 400/230 V.",
+      "tipo": "texto_largo",
+      "placeholder": [
+        "ORIGEN INSTALACION MT/BT",
+        "PENDIENTE DE INDICAR SI EL SUMINISTRO ES EN BAJA TENSIÓN (BT) O EN MEDIA TENSIÓN (MT) CON CENTRO DE TRANSFORMACIÓN PROPIO, Y LAS CARACTERÍSTICAS CORRESPONDIENTES"
+      ]
+    },
+    {
+      "id": "seccion_di",
+      "bloque": "Distribución",
+      "pregunta": "Sección de la derivación individual",
+      "tipo": "texto",
+      "placeholder": [
+        "Sección DI"
+      ]
+    },
+    {
+      "id": "cuadros_cgbt",
+      "bloque": "Distribución",
+      "pregunta": "Cuadros conectados al CGBT",
+      "ayuda": "Escribe uno o varios, separados por coma.",
+      "tipo": "texto_largo",
+      "placeholder": [
+        "Cuadro eléctricos conectados al CGBT",
+        "Cuadro eléctricos conectados al CGBT (numerar tantos como haya)",
+        "Cuadros conectados al CGBT"
+      ]
+    },
+    {
+      "id": "local_seco",
+      "bloque": "Clasificación de locales",
+      "pregunta": "¿Existen locales secos?",
+      "tipo": "si_no_detalle",
+      "placeholder": [
+        "Tipo de local seco"
+      ]
+    },
+    {
+      "id": "local_humedo",
+      "bloque": "Clasificación de locales",
+      "pregunta": "¿Existen locales húmedos?",
+      "tipo": "si_no_detalle",
+      "placeholder": [
+        "Tipo de local humedo"
+      ]
+    },
+    {
+      "id": "local_mojado",
+      "bloque": "Clasificación de locales",
+      "pregunta": "¿Existen locales mojados?",
+      "tipo": "si_no_detalle",
+      "placeholder": [
+        "Tipo de local mojado"
+      ]
+    },
+    {
+      "id": "local_explosion",
+      "bloque": "Clasificación de locales",
+      "pregunta": "¿Existen locales con riesgo de incendio o explosión?",
+      "tipo": "si_no_detalle",
+      "placeholder": [
+        "Tipo de local explosion"
+      ]
+    },
+    {
+      "id": "categoria_descargador",
+      "bloque": "Sobretensiones",
+      "pregunta": "Categoría del descargador de sobretensiones del CGBT",
+      "ayuda": "Ejemplo: Categoría I, Categoría II, etc.",
+      "tipo": "texto",
+      "placeholder": [
+        "Categoría",
+        "Categoría del descargador de sobretensiones del CGBT"
+      ]
+    },
+    {
+      "id": "descargador_cgbt",
+      "bloque": "Sobretensiones",
+      "pregunta": "Descargador de sobretensiones del CGBT",
+      "ayuda": "Indica Up e Imax. Ejemplo: 1,2 kV / 15 kA.",
+      "tipo": "texto",
+      "placeholder": [
+        "Descargador de sobretensiones CGBT- Up e Imax"
+      ]
+    },
+    {
+      "id": "descargador_ccm",
+      "bloque": "Sobretensiones",
+      "pregunta": "Descargador de sobretensiones del CCM",
+      "ayuda": "Si no hay CCM, escribe '-'.",
+      "tipo": "texto",
+      "placeholder": [
+        "Descargador de sobretensiones CCM - Up e Imax"
+      ]
+    },
+    {
+      "id": "ud_cgbt",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "Ud máxima CGBT",
+      "tipo": "numero",
+      "placeholder": [
+        "Ud máx CGBT"
+      ]
+    },
+    {
+      "id": "id_cgbt",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "IΔ máxima CGBT",
+      "ayuda": "En amperios. Ejemplo: 0,3.",
+      "tipo": "numero",
+      "placeholder": [
+        "IΔ máx CGBT"
+      ]
+    },
+    {
+      "id": "rt_cgbt",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "Rt máxima CGBT",
+      "ayuda": "Puedes dejarlo vacío y se calculará como Ud / IΔ.",
+      "tipo": "numero",
+      "placeholder": [
+        "Rt máx  CGBT",
+        "Rt máx CGBT"
+      ]
+    },
+    {
+      "id": "ud_ccm",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "Ud máxima CCMs",
+      "tipo": "texto",
+      "placeholder": [
+        "Ud máx CCMs"
+      ]
+    },
+    {
+      "id": "id_ccm",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "IΔ máxima CCMs",
+      "tipo": "texto",
+      "placeholder": [
+        "IΔ máx CCMs"
+      ]
+    },
+    {
+      "id": "rt_ccm",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "Rt máxima CCMs",
+      "tipo": "texto",
+      "placeholder": [
+        "Rt máx CCMs"
+      ]
+    },
+    {
+      "id": "ud_secundarios",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "Ud máxima cuadros secundarios",
+      "tipo": "texto",
+      "placeholder": [
+        "Ud máx C. Secundarios"
+      ]
+    },
+    {
+      "id": "id_secundarios",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "IΔ máxima cuadros secundarios",
+      "tipo": "texto",
+      "placeholder": [
+        "IΔ máx C. Secundarios"
+      ]
+    },
+    {
+      "id": "rt_secundarios",
+      "bloque": "Contactos indirectos y tierras",
+      "pregunta": "Rt máxima cuadros secundarios",
+      "tipo": "texto",
+      "placeholder": [
+        "Rt máx C. Secundarios"
+      ]
+    },
+    {
+      "id": "metros_cable_cu",
+      "bloque": "Red de tierras",
+      "pregunta": "Metros de cable de cobre",
+      "tipo": "numero",
+      "placeholder": [
+        "Metros cable cu"
+      ]
+    },
+    {
+      "id": "numero_picas",
+      "bloque": "Red de tierras",
+      "pregunta": "Número de picas",
+      "tipo": "numero",
+      "placeholder": [
+        "Nº de picas"
+      ]
+    },
+    {
+      "id": "lleva_pararrayos",
+      "bloque": "Condicionales",
+      "pregunta": "¿Lleva pararrayos?",
+      "tipo": "si_no",
+      "condicional": "Lleva_pararrayos",
+      "placeholder": [
+        "PENDIENTE DE DEFINICIÓN PARARRAYOS"
+      ]
+    },
+    {
+      "id": "lleva_bateria",
+      "bloque": "Batería de condensadores",
+      "pregunta": "¿Lleva batería de condensadores?",
+      "tipo": "si_no",
+      "condicional": "Lleva_Bateria_Condensadores",
+      "placeholder": [
+        "PENDIENTE DE DEFINICIÓN BATERIA CONDENSADORES"
+      ]
+    },
+    {
+      "id": "potencia_bateria",
+      "bloque": "Batería de condensadores",
+      "pregunta": "Potencia de la batería",
+      "mostrar_si": {
+        "id": "lleva_bateria",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "potencia de la bateria"
+      ]
+    },
+    {
+      "id": "escalones_bateria",
+      "bloque": "Batería de condensadores",
+      "pregunta": "Escalones de la batería",
+      "mostrar_si": {
+        "id": "lleva_bateria",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "escalones de la bateria"
+      ]
+    },
+    {
+      "id": "marca_bateria",
+      "bloque": "Batería de condensadores",
+      "pregunta": "Marca de la batería",
+      "mostrar_si": {
+        "id": "lleva_bateria",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "marca de la bateria"
+      ]
+    },
+    {
+      "id": "modelo_bateria",
+      "bloque": "Batería de condensadores",
+      "pregunta": "Modelo de la batería",
+      "mostrar_si": {
+        "id": "lleva_bateria",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "modelo de la bateria"
+      ]
+    },
+    {
+      "id": "lleva_bote_fijo",
+      "bloque": "Bote fijo",
+      "pregunta": "¿Lleva bote fijo?",
+      "ayuda": "Si el suministro es BT normalmente será NO.",
+      "tipo": "si_no",
+      "condicional": "Lleva_Bote_fijo",
+      "placeholder": [
+        "PENDIENTE DE DEFINICIÓN BATERIA BOTE FIJO",
+        "PENDIENTE DE DEFINICIÓN BOTE FIJO"
+      ]
+    },
+    {
+      "id": "potencia_bote",
+      "bloque": "Bote fijo",
+      "pregunta": "Potencia del bote fijo",
+      "ayuda": "Si lo dejas pendiente y hay potencia total de CT, se estimará como el 5 %.",
+      "mostrar_si": {
+        "id": "lleva_bote_fijo",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "potencia bote"
+      ]
+    },
+    {
+      "id": "marca_bote_fijo",
+      "bloque": "Bote fijo",
+      "pregunta": "Marca del bote fijo",
+      "mostrar_si": {
+        "id": "lleva_bote_fijo",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "marca del bote fijo"
+      ]
+    },
+    {
+      "id": "modelo_bote_fijo",
+      "bloque": "Bote fijo",
+      "pregunta": "Modelo del bote fijo",
+      "mostrar_si": {
+        "id": "lleva_bote_fijo",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "modelo del bote fijo"
+      ]
+    },
+    {
+      "id": "caracteristicas_bote_fijo",
+      "bloque": "Bote fijo",
+      "pregunta": "Características del bote fijo",
+      "ayuda": "Puedes indicar intensidad, tensión, protecciones o dejarlo pendiente para completar después.",
+      "mostrar_si": {
+        "id": "lleva_bote_fijo",
+        "valor": "SI"
+      },
+      "tipo": "texto_largo",
+      "placeholder": [
+        "caracteristicas del bote fijo"
+      ]
+    },
+    {
+      "id": "lleva_alumbrado",
+      "bloque": "Alumbrado exterior",
+      "pregunta": "¿Lleva alumbrado exterior?",
+      "ayuda": "Este bloque solo afecta al alumbrado exterior y a su reglamento de eficiencia energética. No afecta a la recarga de vehículo eléctrico.",
+      "tipo": "si_no",
+      "placeholder": []
+    },
+    {
+      "id": "luminarias",
+      "bloque": "Alumbrado exterior",
+      "pregunta": "Tipos de luminarias exteriores",
+      "ayuda": "Añade tantas filas como tipos existan. Se calculará la potencia total.",
+      "mostrar_si": {
+        "id": "lleva_alumbrado",
+        "valor": "SI"
+      },
+      "tipo": "luminarias",
+      "placeholder": [
+        "Tipo Luminaria 1",
+        "numero de luminarias 1",
+        "Potencia Luminaria 1",
+        "Tipo Luminaria 2",
+        "numero de luminarias 2",
+        "Potencia Luminaria 2",
+        "potencia de cada tipo"
+      ]
+    },
+    {
+      "id": "altura_columnas",
+      "bloque": "Alumbrado exterior",
+      "pregunta": "Altura de las columnas",
+      "mostrar_si": {
+        "id": "lleva_alumbrado",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "altura de las columnas"
+      ]
+    },
+    {
+      "id": "ubicacion_cuadro_alumbrado",
+      "bloque": "Alumbrado exterior",
+      "pregunta": "Ubicación del cuadro de control de alumbrado",
+      "mostrar_si": {
+        "id": "lleva_alumbrado",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "ubicacion del cuadro de control de alumbrado"
+      ]
+    },
+    {
+      "id": "circuitos_alumbrado",
+      "bloque": "Alumbrado exterior",
+      "pregunta": "Circuitos de alumbrado",
+      "mostrar_si": {
+        "id": "lleva_alumbrado",
+        "valor": "SI"
+      },
+      "tipo": "opciones",
+      "opciones": [
+        "monofásicos",
+        "trifásicos"
+      ],
+      "placeholder": [
+        "monofosicos",
+        "trifasicos"
+      ]
+    },
+    {
+      "id": "lleva_rve",
+      "bloque": "Recarga de vehículo eléctrico",
+      "pregunta": "¿Lleva recarga de vehículo eléctrico?",
+      "ayuda": "Este bloque solo afecta al apartado de recarga VE. No depende de si existe alumbrado exterior.",
+      "tipo": "si_no",
+      "placeholder": []
+    },
+    {
+      "id": "marca_rve",
+      "bloque": "Recarga de vehículo eléctrico",
+      "pregunta": "Marca del equipo RVE",
+      "mostrar_si": {
+        "id": "lleva_rve",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Marca equipo"
+      ]
+    },
+    {
+      "id": "modelo_rve",
+      "bloque": "Recarga de vehículo eléctrico",
+      "pregunta": "Modelo del equipo RVE",
+      "mostrar_si": {
+        "id": "lleva_rve",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Modelo equipo"
+      ]
+    },
+    {
+      "id": "potencia_rve",
+      "bloque": "Recarga de vehículo eléctrico",
+      "pregunta": "Potencia del equipo RVE",
+      "mostrar_si": {
+        "id": "lleva_rve",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Potencia RVE"
+      ]
+    },
+    {
+      "id": "lleva_fv",
+      "bloque": "Instalación fotovoltaica",
+      "pregunta": "¿Lleva instalación fotovoltaica?",
+      "tipo": "si_no",
+      "condicional": "Lleva_Fotovoltaica",
+      "placeholder": []
+    },
+    {
+      "id": "ubicacion_fv",
+      "bloque": "Instalación fotovoltaica",
+      "pregunta": "¿La instalación fotovoltaica va en suelo o en cubierta?",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "opciones",
+      "opciones": [
+        "Suelo",
+        "Cubierta"
+      ],
+      "placeholder": [
+        "Suelo o Cubierta"
+      ]
+    },
+    {
+      "id": "edificio_fv",
+      "bloque": "Instalación fotovoltaica",
+      "pregunta": "Edificio o zona donde se instala la FV",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Edificio FV"
+      ]
+    },
+    {
+      "id": "numero_paneles_fv",
+      "bloque": "Módulos fotovoltaicos",
+      "pregunta": "Número de paneles FV",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "numero",
+      "placeholder": [
+        "Numero paneles FV",
+        "Número paneles FV"
+      ]
+    },
+    {
+      "id": "potencia_panel_fv",
+      "bloque": "Módulos fotovoltaicos",
+      "pregunta": "Potencia de cada panel",
+      "ayuda": "Ejemplo: 550 Wp.",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Potencia paneles"
+      ]
+    },
+    {
+      "id": "marca_placa",
+      "bloque": "Módulos fotovoltaicos",
+      "pregunta": "Marca de la placa fotovoltaica",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Marca placa"
+      ]
+    },
+    {
+      "id": "modelo_placa",
+      "bloque": "Módulos fotovoltaicos",
+      "pregunta": "Modelo de la placa fotovoltaica",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Modelo placa"
+      ]
+    },
+    {
+      "id": "numero_strings_fv",
+      "bloque": "Strings FV",
+      "pregunta": "Número total de strings",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "numero",
+      "placeholder": [
+        "Numero strings",
+        "Número strings"
+      ]
+    },
+    {
+      "id": "numero_tipos_strings_fv",
+      "bloque": "Strings FV",
+      "pregunta": "¿Cuántos tipos de strings diferentes hay por número de placas?",
+      "ayuda": "Ejemplo: 2 si hay strings de 12 placas y strings de 14 placas.",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "numero",
+      "placeholder": [
+        "Numero tipos strings",
+        "Número tipos strings"
+      ]
+    },
+    {
+      "id": "placas_por_string_fv",
+      "bloque": "Strings FV",
+      "pregunta": "Placas por string",
+      "ayuda": "Ejemplo: 2 strings de 12 placas y 1 string de 14 placas.",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto_largo",
+      "placeholder": [
+        "Placas por string",
+        "Placas por string 1",
+        "Placas por string 2"
+      ]
+    },
+    {
+      "id": "numero_inversores_fv",
+      "bloque": "Inversores FV",
+      "pregunta": "Número de inversores",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "numero",
+      "placeholder": [
+        "Numero inversores",
+        "Número inversores"
+      ]
+    },
+    {
+      "id": "potencia_inversores_fv",
+      "bloque": "Inversores FV",
+      "pregunta": "Potencia de los inversores",
+      "ayuda": "Ejemplo: 50 kW por inversor o 2 x 50 kW.",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Potencia inversores"
+      ]
+    },
+    {
+      "id": "marca_inversor",
+      "bloque": "Inversores FV",
+      "pregunta": "Marca del inversor",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Marca inversor"
+      ]
+    },
+    {
+      "id": "modelo_inversor",
+      "bloque": "Inversores FV",
+      "pregunta": "Modelo del inversor",
+      "mostrar_si": {
+        "id": "lleva_fv",
+        "valor": "SI"
+      },
+      "tipo": "texto",
+      "placeholder": [
+        "Modelo inversor",
+        "Caracteristicas Inversor",
+        "Aspecto Inversor"
+      ]
+    }
+  ]
+}

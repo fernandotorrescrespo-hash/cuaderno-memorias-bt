@@ -1,0 +1,15 @@
+{
+  "equipos": [
+    {
+      "categoria": "RVE",
+      "marca": "CIRCUTOR",
+      "modelo": "URBAN-WB MASTER M2-C1",
+      "caracteristicas": "Caja mural de recarga interior CIRCUTOR URBAN-WB MASTER M2-C1, código V20635, con alimentación monofásica 230 V~ ±10 %, corriente máxima de salida 32 A y potencia máxima de salida 7,4 kW. Dispone de dos tomas con cable Tipo 1, modo de carga 3 según IEC 61851-1, comunicaciones Ethernet, protocolo OCPP, identificación RFID y protección diferencial tipo A.",
+      "imagen": "",
+      "aspecto": "Dimensiones de envolvente 382 x 928 x 222 mm.",
+      "fuentes": [
+        "https://circutor.com/productos/cargadores-para-vehiculos-electricos/cajas-de-recarga-interior/product/V20635./"
+      ]
+    }
+  ]
+}
