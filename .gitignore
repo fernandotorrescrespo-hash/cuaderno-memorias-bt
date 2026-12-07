@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+datos/
+generadas/
+assets/
+plantillas/*.docx
+!plantillas/memoria_ejemplo.docx
